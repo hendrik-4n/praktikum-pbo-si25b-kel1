@@ -11,7 +11,7 @@ import java.sql.SQLException;
  * @author Vaulthen
  */
 public class KoneksiDB {
-    private static final String URL = "jdbc:mysql://localhost:3306/db_inv_lab_si";
+    private static final String URL = "jdbc:mysql://localhost:3306/db_surat_si";
     private static final String USER = "root";
     private static final String PASS = "";
 
